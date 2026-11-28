@@ -17,10 +17,6 @@ We propose Semantic Label Propagation (SLP), a semi-supervised approach for tran
 │   ├── RQ3/
 │   ├── RQ4/
 │   └── src/
-├── <b>figs/</b>
-│   ├── slp.pdf
-│   ├── slp.svg
-│   └── slp.txt
 └── <b>models/</b>
     ├── classifiers/
     ├── clusterer/
@@ -30,15 +26,13 @@ We propose Semantic Label Propagation (SLP), a semi-supervised approach for tran
 
 ## Repository Organization
 
-The repository is organized into four main components:
+The repository is organized into three main components:
 
 1. **[`datasets/`](./datasets/)**: contains all experimental data used in our study, including PROMISE (source dataset), SwaRD (target dataset), evaluation samples, automated baseline predictions, participant annotations, and adjudicated labels. During peer review, these data are distributed separately through the private link provided in the Data Availability section (Section IX) of the submitted manuscript. See [`datasets/README.md`](./datasets/README.md) for download and setup instructions.
 
 2. **[`evaluation/`](./evaluation/)**: contains the evaluation notebooks, supporting materials, implementation code, appendices, and environment configuration required to reproduce the results of each research question (RQ1–RQ4).
 
-3. **[`figs/`](./figs/)**: contains the Mermaid source code and rendered versions of Figure 1, illustrating the SLP pipeline.
-
-4. **[`models/`](./models/)**: contains all trained models used in the study, except those trained during nested and flat cross-validation in RQ4. See [`models/README.md`](./models/README.md) for further details on model availability and reproducibility.
+3. **[`models/`](./models/)**: contains all trained models used in the study, except those trained during nested and flat cross-validation in RQ4. See [`models/README.md`](./models/README.md) for further details on model availability and reproducibility.
 
 Further details and replication instructions are provided in the corresponding directory-level README files.
 
