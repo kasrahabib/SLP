@@ -1,0 +1,86 @@
+/figs/*
+
+# ============================================================
+# Complet Research SwaRD Dataset
+# ============================================================
+complet_research_SwaRD/*
+
+# ============================================================
+# Datasets — distributed separately during peer review
+# ============================================================
+
+/datasets/*
+!/datasets/README.md
+
+
+# ============================================================
+# Models — retain only selected SLP models and documentation
+# ============================================================
+
+/models/*
+!/models/README.md
+
+# Selected MPNet embedding model
+!/models/embedders/
+/models/embedders/*
+!/models/embedders/multiclass/
+/models/embedders/multiclass/*
+!/models/embedders/multiclass/embedder-nfsubclasses-requirements-all-mpnet-base-v2/
+
+# Selected K-means model
+!/models/clusterer/
+/models/clusterer/*
+!/models/clusterer/multiclass/
+/models/clusterer/multiclass/*
+!/models/clusterer/multiclass/multiclass_kmeans_promise80.joblib
+
+
+# ============================================================
+# Caches and generated files — repository-wide
+# ============================================================
+
+*.arrow
+.cache/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+
+# ============================================================
+# Execution and training logs — repository-wide
+# ============================================================
+
+logs/
+*.log
+events.out.tfevents.*
+
+
+# ============================================================
+# RQ4 — exclude full model weights and training states
+# ============================================================
+
+/evaluation/RQ4/**/model.safetensors
+/evaluation/RQ4/**/model-*.safetensors
+/evaluation/RQ4/**/pytorch_model*.bin
+/evaluation/RQ4/**/tf_model*.h5
+/evaluation/RQ4/**/optimizer.pt
+/evaluation/RQ4/**/scheduler.pt
+/evaluation/RQ4/**/rng_state*.pth
+/evaluation/RQ4/**/scaler.pt
+
+# Individual predictions and ground-truth labels
+/evaluation/RQ4/**/predictions.csv
+
+# Near-duplicate analysis containing original requirement text
+/evaluation/RQ4/supporting_materials/artifacts_nested/02_near_duplicates.ipynb
+
+
+# ============================================================
+# Credentials and local dataset archives
+# ============================================================
+
+.env
+.env.*
+!.env.example
+/datasets.zip

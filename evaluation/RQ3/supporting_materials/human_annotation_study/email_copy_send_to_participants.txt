@@ -1,0 +1,27 @@
+Dear [Participant],
+
+We would like to invite you to participate in a research study involving the classification of non-functional requirements.
+
+Attached is your study package containing:
+
+Annotation protocol: Please read this document for information about the study and instructions for completing the labeling task. You do not need to return it.
+
+Background information and consent form: Please read the informed consent information on the first sheet, complete the Background Information sheet, and confirm your consent by checking the corresponding box. Return the completed form by replying to this email before beginning the labeling task.
+
+Your study access
+
+Participant ID: [Participant ID]
+Web application: [Study application URL]
+Username: [Assigned username]
+Pre-assigned password: [Redacted]
+Labeling project: [Participant ID]
+
+After signing in, you will see the labeling project assigned to your participant ID.
+
+Please select your assigned participant ID in the background form and save it as [PARTICIPANT ID]_background.xlsx before returning it.
+
+If you have any questions or technical problems, please contact me.
+
+Best regards,
+[Researcher]
+ 

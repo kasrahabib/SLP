@@ -1,0 +1,37 @@
+{
+  "model": "deberta_v3_base",
+  "family": "plm",
+  "selected_parameters": {
+    "learning_rate": 2e-05,
+    "num_epochs": 16,
+    "batch_size": 16,
+    "class_weighting": "balanced",
+    "weight_decay": 0.1,
+    "scheduler": "cosine",
+    "warmup_ratio": 0.0
+  },
+  "training_parameters": {
+    "learning_rate": 2e-05,
+    "num_epochs": 16,
+    "batch_size": 16,
+    "class_weighting": "balanced",
+    "weight_decay": 0.1,
+    "scheduler": "cosine",
+    "warmup_ratio": 0.0
+  },
+  "mean_macro_f1": 0.9038455447551131,
+  "n_trials": 40,
+  "pruned_trials": 17,
+  "duplicate_trials": 4,
+  "search_seconds": 8458.849834511057,
+  "study_seed": 45,
+  "environment": {
+    "checkpoint": "microsoft/deberta-v3-base",
+    "hub_id": "microsoft/deberta-v3-base",
+    "transformers": "4.57.6",
+    "torch": "2.14.0+cu126",
+    "optuna": "5.0.0",
+    "attn_implementation": "eager",
+    "revision": "8ccc9b6f36199bec6961081d44eb72fb3f7353f3"
+  }
+}

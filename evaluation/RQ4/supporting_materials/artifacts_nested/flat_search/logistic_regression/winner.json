@@ -1,0 +1,34 @@
+{
+  "model": "logistic_regression",
+  "family": "classical",
+  "selected_parameters": {
+    "ngram_max": 1,
+    "min_df": 1,
+    "sublinear_tf": true,
+    "stop_words": "none",
+    "C_exp": 1.5,
+    "class_weighting": "balanced"
+  },
+  "training_parameters": {
+    "ngram_max": 1,
+    "min_df": 1,
+    "sublinear_tf": true,
+    "stop_words": "none",
+    "C": 31.622776601683793,
+    "class_weighting": "balanced"
+  },
+  "mean_macro_f1": 0.7463195936346813,
+  "n_trials": 150,
+  "pruned_trials": 63,
+  "duplicate_trials": 43,
+  "search_seconds": 1214.9215436112136,
+  "study_seed": 43,
+  "environment": {
+    "checkpoint": "n/a",
+    "hub_id": null,
+    "transformers": "4.57.6",
+    "torch": "2.14.0+cu126",
+    "optuna": "5.0.0",
+    "attn_implementation": "eager"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "model": "bert_base_cased",
+  "family": "plm",
+  "selected_parameters": {
+    "learning_rate": 1e-05,
+    "num_epochs": 12,
+    "batch_size": 16,
+    "class_weighting": "balanced",
+    "weight_decay": 0.1,
+    "scheduler": "linear",
+    "warmup_ratio": 0.1
+  },
+  "training_parameters": {
+    "learning_rate": 1e-05,
+    "num_epochs": 12,
+    "batch_size": 16,
+    "class_weighting": "balanced",
+    "weight_decay": 0.1,
+    "scheduler": "linear",
+    "warmup_ratio": 0.1
+  },
+  "mean_macro_f1": 0.8917502790140212,
+  "n_trials": 40,
+  "pruned_trials": 19,
+  "duplicate_trials": 5,
+  "search_seconds": 5639.947751766071,
+  "study_seed": 44,
+  "environment": {
+    "checkpoint": "bert-base-cased",
+    "hub_id": "bert-base-cased",
+    "transformers": "4.57.6",
+    "torch": "2.14.0+cu126",
+    "optuna": "5.0.0",
+    "attn_implementation": "eager",
+    "revision": "cd5ef92a9fb2f889e972770a36d4ed042daf221e"
+  }
+}

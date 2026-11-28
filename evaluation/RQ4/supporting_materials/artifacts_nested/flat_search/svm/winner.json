@@ -1,0 +1,36 @@
+{
+  "model": "svm",
+  "family": "classical",
+  "selected_parameters": {
+    "ngram_max": 2,
+    "min_df": 1,
+    "sublinear_tf": false,
+    "stop_words": "none",
+    "C_exp": 0.5,
+    "class_weighting": "balanced",
+    "loss": "squared_hinge"
+  },
+  "training_parameters": {
+    "ngram_max": 2,
+    "min_df": 1,
+    "sublinear_tf": false,
+    "stop_words": "none",
+    "C": 3.1622776601683795,
+    "class_weighting": "balanced",
+    "loss": "squared_hinge"
+  },
+  "mean_macro_f1": 0.7483146183458563,
+  "n_trials": 150,
+  "pruned_trials": 55,
+  "duplicate_trials": 54,
+  "search_seconds": 71.07405402138829,
+  "study_seed": 42,
+  "environment": {
+    "checkpoint": "n/a",
+    "hub_id": null,
+    "transformers": "4.57.6",
+    "torch": "2.14.0+cu126",
+    "optuna": "5.0.0",
+    "attn_implementation": "eager"
+  }
+}
