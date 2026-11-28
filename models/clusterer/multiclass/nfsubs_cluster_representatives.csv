@@ -1,0 +1,11 @@
+cluster,representative_idx,original_cls,text
+0,26,PE,System shall let customers register on the website as a “pay as you go” user in under 5 minutes.
+1,38,O,The system shall able to operate within a business office environment typical of the Nursing Department at DePaul University.
+2,16,SE,The Disputes application shall ensure that only authorized users are allowed to logon to the application.
+3,159,US,The product shall use symbols and words that are naturally understandable by the realtor community.
+4,20,LF,The look and feel of the system shall conform to the user interface standards of the smart device.
+5,72,SC,The product shall be able to handle 10 000 concurrent users within 2 years of the initial launch.
+6,47,A,The product shall achieve a 98% uptime. The product shall not fail more than 2% of the available online time.
+7,173,MN,All changes updates and additions to the WCS system shall be updated in the WCS Developer and WCS User Guides. Every change must be reflected in WCS system documentation
+8,104,L,All business rules specified in the Disputes System shall be in compliance with the Merchant Operating Regulations.
+9,41,FT,The product shall retain user preferences in the event of a failure.

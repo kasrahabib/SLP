@@ -14,28 +14,6 @@ complet_research_SwaRD/*
 
 
 # ============================================================
-# Models — retain only selected SLP models and documentation
-# ============================================================
-
-/models/*
-!/models/README.md
-
-# Selected MPNet embedding model
-!/models/embedders/
-/models/embedders/*
-!/models/embedders/multiclass/
-/models/embedders/multiclass/*
-!/models/embedders/multiclass/embedder-nfsubclasses-requirements-all-mpnet-base-v2/
-
-# Selected K-means model
-!/models/clusterer/
-/models/clusterer/*
-!/models/clusterer/multiclass/
-/models/clusterer/multiclass/*
-!/models/clusterer/multiclass/multiclass_kmeans_promise80.joblib
-
-
-# ============================================================
 # Caches and generated files — repository-wide
 # ============================================================
 
