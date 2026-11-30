@@ -4,17 +4,19 @@ This repository provides the ***replication package*** for our paper, **“Semi-
 
 We propose Semantic Label Propagation (SLP), a semi-supervised approach for transferring requirement labels from a small, human-labeled source dataset to a large, unlabeled target dataset under domain shift. SLP fine-tunes sentence embeddings, clusters requirements based on semantic similarity, and propagates labels through cluster representatives while preserving source-label fidelity.
 
-> [!WARNING]
-> Due to the inclusion of trained models from RQ1–RQ3, the repository size exceeds 2 GB. Downloading the repository via GitHub's **Download ZIP** option may result in a timeout. If this occurs, please use Git LFS:
+> [!NOTE]<br>
+> **Downloading the replication package:** The trained model weights for RQ1–RQ3 are stored using Git LFS, requiring approximately 2 GB of downloads and 4 GB of local disk space (including the LFS cache). RQ4 model weights are excluded due to their size (~300 GB) but can be provided upon request.
+>
+> Downloads may occasionally be slow or time out due to network conditions or temporary GitHub service issues. We recommend the following commands to download the repository and monitor the model weight download progress separately:
 >
 > ```bash
 > git lfs install
-> git clone https://github.com/kasrahabib/SLP.git
+> GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/kasrahabib/SLP.git
 > cd SLP
 > git lfs pull
 > ```
 >
-> This workaround is intended for the peer-review phase. A stable ZIP archive of the replication package will be made available on Zenodo upon publication.
+> If you experience download issues, please try again later or feel free to contact us.
 
 ## Repository Structure
 
